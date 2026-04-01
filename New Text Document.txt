@@ -1,0 +1,6 @@
+Frontend files :
+
+Screens - DebugScreen - 154 line 
+Config - line no. 20
+services- apiservices line no. 6
+.env - Bae URL and API URI change ip address IPV4
