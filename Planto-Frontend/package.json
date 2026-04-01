@@ -1,0 +1,83 @@
+{
+  "name": "arveda",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "expo start --dev-client",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web"
+  },
+  "dependencies": {
+    "@expo/config-plugins": "~9.0.0",
+    "@expo/metro-runtime": "~4.0.1",
+    "@expo/vector-icons": "^14.1.0",
+    "@google/generative-ai": "^0.24.0",
+    "@react-native-async-storage/async-storage": "1.23.1",
+    "@react-native-community/netinfo": "^11.4.1",
+    "@react-native-picker/picker": "2.9.0",
+    "@react-navigation/bottom-tabs": "^7.3.10",
+    "@react-navigation/native": "^7.1.6",
+    "@react-navigation/native-stack": "^7.3.10",
+    "@react-navigation/stack": "^7.2.10",
+    "@rneui/base": "^4.0.0-rc.7",
+    "@rneui/themed": "^4.0.0-rc.8",
+    "@stripe/stripe-react-native": "0.38.6",
+    "axios": "^1.8.4",
+    "dotenv": "^16.5.0",
+    "expo": "~52.0.43",
+    "expo-av": "~15.0.2",
+    "expo-blur": "~14.0.3",
+    "expo-camera": "^16.0.18",
+    "expo-constants": "^17.0.8",
+    "expo-dev-client": "~5.0.19",
+    "expo-document-picker": "~13.0.3",
+    "expo-font": "~13.0.4",
+    "expo-gl": "~15.0.5",
+    "expo-image": "^2.0.7",
+    "expo-image-manipulator": "~13.0.6",
+    "expo-image-picker": "~16.0.6",
+    "expo-intent-launcher": "~12.0.2",
+    "expo-linear-gradient": "~14.0.2",
+    "expo-media-library": "~17.0.6",
+    "expo-print": "~14.0.3",
+    "expo-sharing": "~13.0.1",
+    "expo-speech": "~13.0.1",
+    "expo-status-bar": "~2.0.1",
+    "expo-three": "^2.2.1",
+    "lottie-react-native": "7.1.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-native": "0.76.9",
+    "react-native-gesture-handler": "~2.20.2",
+    "react-native-gradle-plugin": "^0.71.19",
+    "react-native-pdf": "^6.7.7",
+    "react-native-picker-select": "^9.3.1",
+    "react-native-reanimated": "~3.16.1",
+    "react-native-safe-area-context": "4.12.0",
+    "react-native-screens": "~4.4.0",
+    "react-native-web": "~0.19.13",
+    "react-native-webview": "13.12.5",
+    "three": "^0.149.0"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.26.10",
+    "@expo/config-plugins": "~9.0.0",
+    "babel-plugin-module-resolver": "^5.0.2",
+    "babel-preset-expo": "^12.0.11",
+    "react-native-dotenv": "^3.4.11"
+  },
+  "expo": {
+    "doctor": {
+      "reactNativeDirectoryCheck": {
+        "exclude": [
+          "@stripe/stripe-react-native",
+          "dotenv",
+          "three"
+        ],
+        "listUnknownPackages": false
+      }
+    }
+  },
+  "private": true
+}
